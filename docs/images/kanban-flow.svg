@@ -1,0 +1,39 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="32" fill="#0E0E12"/>
+  <rect x="40" y="40" width="1520" height="820" rx="28" fill="#14141A" stroke="#2A2A35"/>
+  <text x="84" y="120" fill="#F4F4F5" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">Fluxo do meu kanban em GitHub</text>
+  <text x="84" y="166" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="24">Do card local ao fechamento da entrega com rastreabilidade</text>
+
+  <rect x="90" y="250" width="260" height="170" rx="24" fill="#1B1B23" stroke="#3A3A48"/>
+  <text x="120" y="312" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">1. Escopo local</text>
+  <text x="120" y="356" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Template correto</text>
+  <text x="120" y="390" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Objetivo e risco</text>
+
+  <rect x="410" y="250" width="260" height="170" rx="24" fill="#1B1B23" stroke="#3A3A48"/>
+  <text x="440" y="312" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">2. Card pronto</text>
+  <text x="440" y="356" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Labels e projeto</text>
+  <text x="440" y="390" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Critério de pronto</text>
+
+  <rect x="730" y="250" width="260" height="170" rx="24" fill="#1B1B23" stroke="#3A3A48"/>
+  <text x="760" y="312" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">3. GitHub issue</text>
+  <text x="760" y="356" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Issue criada</text>
+  <text x="760" y="390" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">URL e número salvos</text>
+
+  <rect x="1050" y="250" width="260" height="170" rx="24" fill="#1B1B23" stroke="#3A3A48"/>
+  <text x="1080" y="312" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">4. Kanban</text>
+  <text x="1080" y="356" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Backlog</text>
+  <text x="1080" y="390" fill="#C4C4D0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Agora e validação</text>
+
+  <rect x="570" y="560" width="420" height="170" rx="28" fill="#2A0F14" stroke="#C1121F"/>
+  <text x="610" y="622" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">5. Conclusão com registro</text>
+  <text x="610" y="668" fill="#F1B6BC" font-family="Segoe UI, Arial, sans-serif" font-size="24">Issue fechada, comentário final e</text>
+  <text x="610" y="702" fill="#F1B6BC" font-family="Segoe UI, Arial, sans-serif" font-size="24">histórico técnico reaproveitável</text>
+
+  <path d="M350 335H410" stroke="#C1121F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M670 335H730" stroke="#C1121F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M990 335H1050" stroke="#C1121F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1180 420V500C1180 520 1164 536 1144 536H806C786 536 770 552 770 572V560" stroke="#C1121F" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="380" cy="335" r="10" fill="#C1121F"/>
+  <circle cx="700" cy="335" r="10" fill="#C1121F"/>
+  <circle cx="1020" cy="335" r="10" fill="#C1121F"/>
+</svg>

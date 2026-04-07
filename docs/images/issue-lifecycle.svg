@@ -1,0 +1,44 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="32" fill="#0C1018"/>
+  <text x="80" y="120" fill="#F4F4F5" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">Ciclo de vida do card</text>
+  <text x="80" y="166" fill="#A1A1AA" font-family="Segoe UI, Arial, sans-serif" font-size="24">Como eu uso tipo de card, estado e rastreabilidade no board</text>
+
+  <rect x="90" y="280" width="220" height="270" rx="24" fill="#171B24" stroke="#334155"/>
+  <text x="130" y="342" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Backlog</text>
+  <text x="130" y="390" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Ideias</text>
+  <text x="130" y="424" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Requisitos</text>
+  <text x="130" y="458" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Spikes</text>
+
+  <rect x="370" y="280" width="220" height="270" rx="24" fill="#171B24" stroke="#334155"/>
+  <text x="430" y="342" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Agora</text>
+  <text x="410" y="390" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Bug crítico</text>
+  <text x="410" y="424" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Melhoria atual</text>
+  <text x="410" y="458" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">QA prioritário</text>
+
+  <rect x="650" y="280" width="220" height="270" rx="24" fill="#171B24" stroke="#334155"/>
+  <text x="680" y="342" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Em andamento</text>
+  <text x="690" y="390" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Execução</text>
+  <text x="690" y="424" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Ajuste técnico</text>
+  <text x="690" y="458" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Implementação</text>
+
+  <rect x="930" y="280" width="220" height="270" rx="24" fill="#171B24" stroke="#334155"/>
+  <text x="960" y="342" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Validação</text>
+  <text x="970" y="390" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">QA</text>
+  <text x="970" y="424" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Evidência</text>
+  <text x="970" y="458" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="22">Ressalvas</text>
+
+  <rect x="1210" y="280" width="220" height="270" rx="24" fill="#1F1B12" stroke="#F59E0B"/>
+  <text x="1276" y="342" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700">Done</text>
+  <text x="1240" y="390" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="22">Issue fechada</text>
+  <text x="1240" y="424" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="22">Comentário final</text>
+  <text x="1240" y="458" fill="#FDE68A" font-family="Segoe UI, Arial, sans-serif" font-size="22">Registro técnico</text>
+
+  <path d="M310 415H370" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M590 415H650" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M870 415H930" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1150 415H1210" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="340" cy="415" r="10" fill="#38BDF8"/>
+  <circle cx="620" cy="415" r="10" fill="#38BDF8"/>
+  <circle cx="900" cy="415" r="10" fill="#38BDF8"/>
+  <circle cx="1180" cy="415" r="10" fill="#38BDF8"/>
+</svg>
